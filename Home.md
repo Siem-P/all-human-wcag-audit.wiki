@@ -34,7 +34,7 @@ Ik heb Lighthouse de website laten scannen op Accessibility. Daaruit is een rati
 
 * Alle links bevatten een beschrijving van de link.
 * De images bevatten een alt-text.
-* Er is een enkele image die een `alt` bevat, alleen wordt deze niet opgenomen in de screenreader omdat het niet gedefinieert staat als `alt=" " `.
+* Er is een enkele image die een `alt` bevat, alleen wordt deze niet opgenomen in de screenreader omdat het niet gedefinieert staat als `alt=" "`.
 
 ### Interactieve elementen checken - (links & buttons)
 
