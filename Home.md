@@ -38,7 +38,7 @@ Ik heb Lighthouse de website laten scannen op Accessibility. Daaruit is een rati
 ### Interactieve elementen checken - (links & buttons)
 
 * De dropdown menu's worden gehighlight met een donkere kleur wanneer de gebruiker er overheen hovered.
-* De cursor veranderd wanneer de gebruikbaar een interactieve actie kan initializeren.
+* De cursor verandert wanneer de gebruikbaar een interactieve actie kan initializeren.
 
 ### Headings & landmarks
 
